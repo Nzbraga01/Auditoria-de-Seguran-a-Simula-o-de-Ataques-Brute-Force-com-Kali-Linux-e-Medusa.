@@ -1,9 +1,0 @@
-Tecnologias utilizadas:
-Tecnologia	Finalidade
-Kali Linux	Sistema operacional para testes de segurança
-Medusa	Ferramenta de auditoria de autenticação
-Metasploitable 2	Máquina virtual vulnerável
-DVWA	Aplicação web intencionalmente vulnerável
-VirtualBox	Virtualização do laboratório
-Nmap	Identificação de serviços e portas
-GitHub	Documentação e compartilhamento
